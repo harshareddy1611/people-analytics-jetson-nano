@@ -1,0 +1,8 @@
+*.pt
+__pycache__/
+runs/
+*.jpg
+*.png
+*.mp4
+swapfile
+*.pyc
