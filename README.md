@@ -27,3 +27,7 @@ CSI Camera
 → Human Detection
 → Counting
 → Tracking
+
+## References
+- YOLOv5 by Ultralytics
+- ByteTrack by ifzhang
